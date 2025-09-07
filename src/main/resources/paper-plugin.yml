@@ -1,0 +1,17 @@
+name: ${plugin_id_formatted}
+version: "${version}"
+dependencies:
+  - name: CommandAPI
+    required: true
+    bootstrap: false
+  - name: NBTAPI
+    required: true
+    bootstrap: false
+load-after:
+  - name: CommandAPI
+    bootstrap: false
+  - name: NBTAPI
+    bootstrap: false
+author: "${author}"
+main: creeperpookie.smputils.Main
+api-version: "1.20"

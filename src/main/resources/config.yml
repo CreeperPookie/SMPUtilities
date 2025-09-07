@@ -1,0 +1,5 @@
+# Controls the direction of gravity (valid values: Down, None, Up)
+gravity-direction: "down"
+
+# Controls the power of gravity (levitation) when set to Up
+gravity-strength: 1
